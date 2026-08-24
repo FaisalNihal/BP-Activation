@@ -56,16 +56,17 @@ const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwPnLALIwMDyC
 
 // Master list of outlets
 const outletMasterList = [
-  { code: 'D062', name: 'Gulshan-1', bpName: 'Afrin', target: 146216 },
-  { code: 'D058', name: 'Uttara -3', bpName: 'Mohona', target: 112640 },
-  { code: 'D109', name: 'Bashundhara, Block-G', bpName: 'Mim', target: 105678 },
-  { code: 'D007', name: 'Green Road', bpName: 'Tonni', target: 103563 },
-  { code: 'D016', name: 'Uttara-11', bpName: 'Mohona', target: 101443 },
-  { code: 'D111', name: 'Banasree D Block Outlet', bpName: 'Mim', target: 80346 },
-  { code: 'D075', name: 'Dhanmondi-27', bpName: 'Moon', target: 67835 },
-  { code: 'F696', name: 'Baro Moghbazar Outlet', bpName: 'Akhi', target: 50000 },
-  { code: 'D006', name: 'Malibag', bpName: 'Akhi', target: 63263 },
-  { code: 'D071', name: 'Mirpur-10', bpName: 'Tonni', target: 66358 }
+  { code: 'D062', name: 'Gulshan-1', bpName: 'Afrin', target: 169387 },
+  { code: 'D058', name: 'Uttara -3', bpName: 'Mohona', target: 90516 },
+  { code: 'D109', name: 'Bashundhara, Block-G', bpName: 'Mim', target: 126170 },
+  { code: 'D007', name: 'Green Road', bpName: 'Shanta', target: 133325 },
+  { code: 'D016', name: 'Uttara-11', bpName: 'Mohona', target: 115417 },
+  { code: 'D111', name: 'Banasree D Block Outlet', bpName: 'Shanta', target: 107131 },
+  { code: 'D075', name: 'Dhanmondi-27', bpName: 'Tonni', target: 66954 },
+  { code: 'D114', name: 'Mogbazar Outlet', bpName: 'Akhi', target: 68485 },
+  { code: 'D006', name: 'Malibag', bpName: 'Akhi', target: 72208 },
+  { code: 'D071', name: 'Mirpur-10', bpName: 'Tonni', target: 75613 },
+  { code: 'MC13G1', name: 'Prince Bazar Limited', bpName: 'Afrin', target: 113552 }
 ];
 
 // Master list of products with MRP
@@ -131,7 +132,7 @@ const productMasterList = [
   { article: '3020623', description: 'Colgate Active Salt Toothpaste60g(BOGOF)', category: 'Toothpaste', brand: 'CAS', mrp: 70 },
 ];
 
-export default function App() {
+function App() {
   // Current month bounds for date picker restriction
   const today = new Date();
   const currentYear = today.getFullYear();
